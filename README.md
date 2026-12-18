@@ -23,8 +23,10 @@ Version 3 of a Java Desktop Banking System built in Eclipse using Java for Comp 
 ## How to run
 Compile and launch the application using JDK 21
 
-javac -d out src/bank/*.java
+```bash
+javac -d out src/bank/*.java        
 java -cp out bank.BankGUI
+```
 
 ## Future improvements 
 - User Authentication
